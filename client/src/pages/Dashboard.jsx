@@ -32,7 +32,7 @@ export default function Dashboard() {
   }
 
   const statCards = [
-    { label: 'Total Tasks', value: stats?.myTasks || 0, icon: ListTodo, color: 'text-blue-600', bg: 'bg-blue-50' },
+    { label: 'Total Tasks', value: stats?.totalTasks || 0, icon: ListTodo, color: 'text-blue-600', bg: 'bg-blue-50' },
     { label: 'In Progress', value: stats?.statusCounts?.in_progress || 0, icon: Clock, color: 'text-yellow-600', bg: 'bg-yellow-50' },
     { label: 'Completed', value: stats?.statusCounts?.done || 0, icon: CheckSquare, color: 'text-green-600', bg: 'bg-green-50' },
     { label: 'Overdue', value: stats?.overdue || 0, icon: AlertTriangle, color: 'text-red-600', bg: 'bg-red-50' },
